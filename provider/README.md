@@ -11,15 +11,15 @@ The provider chain functions as an analogue of the Cosmos Hub. Its governance pa
 * Launch Date: 2023-02-02
 * Launch Gaia Version: [`v9.0.0-rc2`](https://github.com/cosmos/gaia/releases/tag/v9.0.0-rc2)
 
-## v30.0.0-rc0 Upgrade
+## v29.2.0-rc0 Upgrade
 
-The provider chain will upgrade to Gaia `v30.0.0-rc0` on **TBD**
+The provider chain will upgrade to Gaia `v29.2.0-rc0` on **December 1st, 2026**
 
-<!-- * Upgrade height: `19696000`
-  * Estimated upgrade time: `13:00 UTC`
-  * Mintscan countdown: https://www.mintscan.io/ics-testnet-provider/block/19696000
-  * Proposal 332: https://explorer.polypore.xyz/provider/gov/332
-* Upgrade name: `v29.1.0` -->
+* Upgrade height: `TBD`
+  * Estimated upgrade time: `14:00 UTC`
+  * Mintscan countdown: https://www.mintscan.io/ics-testnet-provider/block/TBD
+  * Proposal TBD: https://explorer.polypore.xyz/provider/gov/TBD
+* Upgrade name: `v29.2.0`
 
 <!-- * ⚠️ This is **not** a governance-gated upgrade. You must do one of the following ahead of time:
   1. Set the upgrade height in your node(s) `app.toml` and restart the node.
