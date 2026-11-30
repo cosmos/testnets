@@ -28,7 +28,7 @@ plan:
 2. Wait for the node to stop at the upgrade height.
    * The log will display something like this:
      ```
-     ERR UPGRADE "v29.1.0" NEEDED at height: <upgrade height>: upgrade to v29.1.0 and applying upgrade "v29.1.0" at height:<upgrade height>
+     ERR UPGRADE "v29.2.0" NEEDED at height: <upgrade height>: upgrade to v29.2.0 and applying upgrade "v29.2.0" at height:<upgrade height>
      ```
   * If the node service remains active, you can stop it now.
 3. Replace the binary listed in the unit file with the new release.
@@ -38,17 +38,17 @@ plan:
 
 1. Build or download the binary for the release you are upgrading to.
 2. Create a folder for the new binary in the relevant Cosmovisor directory.
-   * If the upgrade name is `v29.1.0`, you would place the binary under `<node home>/cosmovisor/upgrades/v29.1.0/bin/gaiad`:
+   * If the upgrade name is `v29.2.0`, you would place the binary under `<node home>/cosmovisor/upgrades/v29.2.0/bin/gaiad`:
      ```
      .
      ├── current -> genesis or upgrades/<name>
      ├── genesis
      │   └── bin
-     │       └── gaiad  # old: v29.0.1
+     │       └── gaiad  # old: v29.1.0
      └── upgrades
-         └── v29.1.0
+         └── v29.2.0
              └── bin
-                 └── gaiad  # new: v29.1.0
+                 └── gaiad  # new: v29.2.0
      ```
 3. Verify that Cosmovisor will use the binary you have prepared.
    * The Cosmovisor service should have the auto-download feature disabled. A sample Cosmovisor unit file will look like this:
