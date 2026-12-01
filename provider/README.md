@@ -15,19 +15,27 @@ The provider chain functions as an analogue of the Cosmos Hub. Its governance pa
 
 The provider chain will upgrade to Gaia `v29.2.0-rc0` on **December 1st, 2026**
 
-* Upgrade height: `TBD`
+* Upgrade height: `20076700`
   * Estimated upgrade time: `14:00 UTC`
-  * Mintscan countdown: https://www.mintscan.io/ics-testnet-provider/block/TBD
-  * Proposal TBD: https://explorer.polypore.xyz/provider/gov/TBD
-* Upgrade name: `v29.2.0`
+  * Mintscan countdown: https://www.mintscan.io/ics-testnet-provider/block/20076700
 
-<!-- * ⚠️ This is **not** a governance-gated upgrade. You must do one of the following ahead of time:
-  1. Set the upgrade height in your node(s) `app.toml` and restart the node.
-      ```toml
-      halt-height = 12039600
-      ```
-      Once the the halt height is reached and you have upgraded the binary, set halt-height back to 0 and restart the node.
-  2. Restart the node with the `--halt-height 12039600` flag. Once the the halt height is reached and you have upgraded the binary, restart the node without the `--halt-height` flag. -->
+<!-- * Upgrade name: `v29.2.0` -->
+<!-- * Proposal TBD: https://explorer.polypore.xyz/provider/gov/TBD -->
+
+
+* ⚠️ This is **not** a governance-gated upgrade. You must do the following ahead of time:
+  1. Set the upgrade height in your node(s) `app.toml`
+     ```toml
+     halt-height = 20076700
+     ```
+  2. Restart the node.
+  3. When the halt height is reached, make sure the node has stopped.
+  4. Replace the binary.
+  5. Set the halt height back to 0 in your node(s) `app.toml`:
+     ```toml
+     halt-height = 0
+     ```
+  7. Restart the node.
 
 ## Endpoints
 
@@ -252,3 +260,8 @@ Run the script, and then follow the procedure below to upgrade to the latest ver
 * When the node reaches height `19412200`, it will attempt to upgrade to Gaia `v29.0.0`. You can use Cosmovisor's auto-download feature or install the `v29.0.0-rc0` release binary.
 * When the node reaches height `19549500`, replace the binary with the `v29.0.1` version.
 * When the node reaches height `19695950`, it will attempt to upgrade to Gaia `v29.1.0`. You can use Cosmovisor's auto-download feature or install the `v29.1.0-rc0` release binary.
+* Before the node reaches height `20076700`, stop the service.
+* Set `halt-height = 20076700` in `~/.gaia/config/app.toml` and start the service.
+* When the node reaches height `20076700`, stop the service.
+* Replace the `v29.1.0-rc0` binary with the `v29.2.0-rc1` one.
+* Set `halt-height = 0` in `~/.gaia/config/app.toml` and start the service.
