@@ -11,17 +11,17 @@ The provider chain functions as an analogue of the Cosmos Hub. Its governance pa
 * Launch Date: 2023-02-02
 * Launch Gaia Version: [`v9.0.0-rc2`](https://github.com/cosmos/gaia/releases/tag/v9.0.0-rc2)
 
-## v29.2.0-rc0 Upgrade
+## v29.2.0 Upgrade
 
-The provider chain will upgrade to Gaia `v29.2.0-rc0` on **December 1st, 2026**
+The provider chain will upgrade to Gaia `v29.2.0` on **December 1st, 2026**
 
+* Release page: https://github.com/cosmos/gaia/releases/tag/v29.2.0
 * Upgrade height: `20076700`
   * Estimated upgrade time: `14:00 UTC`
   * Mintscan countdown: https://www.mintscan.io/ics-testnet-provider/block/20076700
 
 <!-- * Upgrade name: `v29.2.0` -->
 <!-- * Proposal TBD: https://explorer.polypore.xyz/provider/gov/TBD -->
-
 
 * ⚠️ This is **not** a governance-gated upgrade. You must do the following ahead of time:
   1. Set the upgrade height in your node(s) `app.toml`
@@ -35,7 +35,7 @@ The provider chain will upgrade to Gaia `v29.2.0-rc0` on **December 1st, 2026**
      ```toml
      halt-height = 0
      ```
-  7. Restart the node.
+  6. Restart the node.
 
 ## Endpoints
 
@@ -263,5 +263,5 @@ Run the script, and then follow the procedure below to upgrade to the latest ver
 * Before the node reaches height `20076700`, stop the service.
 * Set `halt-height = 20076700` in `~/.gaia/config/app.toml` and start the service.
 * When the node reaches height `20076700`, stop the service.
-* Replace the `v29.1.0-rc0` binary with the `v29.2.0-rc1` one.
+* Replace the `v29.1.0-rc0` binary with the `v29.2.0` one.
 * Set `halt-height = 0` in `~/.gaia/config/app.toml` and start the service.
