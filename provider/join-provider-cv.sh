@@ -16,7 +16,7 @@ NODE_KEY_FILE=~/node_key.json
 NODE_HOME=~/.gaia
 NODE_MONIKER=provider
 SERVICE_NAME=cv-provider
-GAIA_VERSION=v29.1.0-rc0
+GAIA_VERSION=v29.2.0
 CHAIN_BINARY_URL=https://github.com/cosmos/gaia/releases/download/$GAIA_VERSION/gaiad-$GAIA_VERSION-linux-amd64
 STATE_SYNC=true
 GAS_PRICE=0.005uatom
@@ -58,19 +58,19 @@ export PATH=$PATH:/usr/local/go/bin
 echo "Installing Gaia..."
 
 # Build from source,
-echo "Installing build-essential..."
-sudo apt install build-essential -y
-echo "Installing Gaia..."
-cd $HOME
-rm -rf gaia
-git clone https://github.com/cosmos/gaia.git
-cd gaia
-git checkout $GAIA_VERSION
-make install
+# echo "Installing build-essential..."
+# sudo apt install build-essential -y
+# echo "Installing Gaia..."
+# cd $HOME
+# rm -rf gaia
+# git clone https://github.com/cosmos/gaia.git
+# cd gaia
+# git checkout $GAIA_VERSION
+# make install
 
 # or download Linux amd64 (unsupported),\
-# wget $CHAIN_BINARY_URL -O $HOME/go/bin/$CHAIN_BINARY
-# chmod +x $HOME/go/bin/$CHAIN_BINARY
+wget $CHAIN_BINARY_URL -O $HOME/go/bin/$CHAIN_BINARY
+chmod +x $HOME/go/bin/$CHAIN_BINARY
 
 # Initialize home directory
 echo "Initializing $NODE_HOME..."
