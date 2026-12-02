@@ -5,25 +5,25 @@ The provider chain functions as an analogue of the Cosmos Hub. Its governance pa
 
 * **Chain-ID**: `provider`
 * **denom**: `uatom`
-* **Current Gaia Version**: [`v29.1.0-rc0`](https://github.com/cosmos/gaia/releases/tag/v29.1.0-rc0), upgraded from v29.0.1 at block height `19549500`.
+* **Current Gaia Version**: [`v29.2.0`](https://github.com/cosmos/gaia/releases/tag/v29.2.0), upgraded from v29.1.0-rc0 at block height `19549500`.
 * **Genesis File:**  [provider-genesis.json](provider-genesis.json), verify with `shasum -a 256 provider-genesis.json`
 * **Genesis sha256sum**: `91870bfb8671f5d60c303f9da8e44b620a5403f913359cc6b212150bfc3e631d`
 * Launch Date: 2023-02-02
 * Launch Gaia Version: [`v9.0.0-rc2`](https://github.com/cosmos/gaia/releases/tag/v9.0.0-rc2)
 
-## v29.2.0 Upgrade
+## v30.0.0 Upgrade
 
-The provider chain will upgrade to Gaia `v29.2.0` on **December 1st, 2026**
+The provider chain will upgrade to Gaia `v30.0.0-rc0` on **TBD**
 
-* Release page: https://github.com/cosmos/gaia/releases/tag/v29.2.0
+<!-- * Release page: https://github.com/cosmos/gaia/releases/tag/v29.2.0
 * Upgrade height: `20076700`
   * Estimated upgrade time: `14:00 UTC`
-  * Mintscan countdown: https://www.mintscan.io/ics-testnet-provider/block/20076700
+  * Mintscan countdown: https://www.mintscan.io/ics-testnet-provider/block/20076700 -->
 
 <!-- * Upgrade name: `v29.2.0` -->
 <!-- * Proposal TBD: https://explorer.polypore.xyz/provider/gov/TBD -->
 
-* ⚠️ This is **not** a governance-gated upgrade. You must do the following ahead of time:
+<!-- * ⚠️ This is **not** a governance-gated upgrade. You must do the following ahead of time:
   1. Set the upgrade height in your node(s) `app.toml`
      ```toml
      halt-height = 20076700
@@ -35,7 +35,7 @@ The provider chain will upgrade to Gaia `v29.2.0` on **December 1st, 2026**
      ```toml
      halt-height = 0
      ```
-  6. Restart the node.
+  6. Restart the node. -->
 
 ## Endpoints
 
